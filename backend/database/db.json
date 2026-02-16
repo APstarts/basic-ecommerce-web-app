@@ -1,0 +1,30 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "3",
+      "title": "Samsung Galaxy S23 Black",
+      "Description": "Storage: 128 GB",
+      "imagePath": "http://localhost:8080/images/s23black.jpeg"
+    },
+    {
+      "id": "4",
+      "title": "OnePlus 11 Silver",
+      "Description": "Storage: 256 GB",
+      "imagePath": "http://localhost:8080/images/oneplus11silver.jpeg"
+    },
+    {
+      "id": "5",
+      "title": "iPhone 16 Blue",
+      "Description": "Storage: 128 GB",
+      "imagePath": "http://localhost:8080/images/iphone17blue.jpeg"
+    },
+    {
+      "id": "1",
+      "title": "iPhone 17 pro Sanaatan",
+      "Description": "Storage: 256 GB",
+      "imagePath": "http://localhost:8080/images/iphone17orange.jpeg"
+    }
+  ],
+  "cart": []
+}
